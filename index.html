@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Escuchando al Campus — UAO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Miranda+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-brand">
+        <div class="nav-logo-placeholder">
+          <!-- LOGO UAO: reemplaza esta imagen -->
+          <img src="media/logo/logo-uao.png" alt="UAO" style="height:42px;" />
+        </div>
+        <div class="nav-brand-text">
+          <span class="nav-title">Escuchando al Campus</span>
+          <span class="nav-sub">Universidad Autónoma de Occidente</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="#zonas" class="nav-link">Zonas</a></li>
+        <li><a href="#galeria" class="nav-link">Galería</a></li>
+        <li><a href="#acerca" class="nav-link">Acerca</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <!-- Placeholder imagen hero -->
+      <div class="hero-img-placeholder">
+        <!-- <img class="img-bg" src="media/images/general/hero.jpg" alt=""> -->
+        <span>Imagen principal del campus (1920×1080px recomendado)</span>
+      </div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <!-- <div class="hero-badge">
+        <i class="fa-solid fa-map-pin"></i>
+        <span>Experiencia Multimedia</span>
+      </div> -->
+      <h1 class="hero-title">
+        Descubre el<br />
+        <em>Campus UAO</em>
+      </h1>
+      <p class="hero-desc">Explora los espacios representativos de la Universidad Autónoma de Occidente a través de imágenes, audio ambiente y descripciones interactivas.</p>
+      <div class="hero-cta">
+        <a href="#zonas" class="btn btn-primary">
+          <i class="fa-solid fa-compass"></i>
+          Explorar Zonas
+        </a>
+        <a href="#acerca" class="btn btn-ghost">
+          <i class="fa-solid fa-circle-info"></i>
+          Conocer más
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label">Zonas Documentadas</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="21">0</span>
+          <span class="stat-label">Personas Encuestadas</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="17">0</span>
+          <span class="stat-label">Fotografias del Campus</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <!-- <span>Desplaza para explorar</span> -->
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- FILTROS + ZONAS -->
+  <section class="zonas-section" id="zonas">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">
+          <i class="fa-solid fa-location-dot"></i>
+          Zonas del Campus
+        </div>
+        <h2 class="section-title">Espacios Representativos</h2>
+        <p class="section-desc">Selecciona una zona para explorar su contenido multimedia: fotografías, audio ambiente y descripción del espacio.</p>
+      </div>
+
+      <!-- Filtros -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">
+          <i class="fa-solid fa-border-all"></i> Todas
+        </button>
+        <button class="filter-btn" data-filter="exterior">
+          <i class="fa-solid fa-tree"></i> Exterior
+        </button>
+        <button class="filter-btn" data-filter="academica">
+          <i class="fa-solid fa-graduation-cap"></i> Académica
+        </button>
+        <button class="filter-btn" data-filter="social">
+          <i class="fa-solid fa-users"></i> Social
+        </button>
+      </div>
+
+      <!-- Cards de zonas -->
+      <div class="zonas-grid" id="zonasGrid">
+
+        <!-- Zona 1 -->
+        <article class="zona-card" data-category="exterior" data-zona="biblioteca">
+          <div class="zona-img-wrap">
+            <div class="zona-img-placeholder">
+              <!-- <i class="fa-solid fa-image"></i> -->
+              <img class="zona1-1" src="media/images/zonas-verdes/foto1.jpg" alt="Zonas Verdes">            
+              <!-- <span>Foto zona (800×600px)</span> -->
+            </div>
+            <div class="zona-overlay">
+              <button class="btn-explore" onclick="openZona('biblioteca')">
+                <i class="fa-solid fa-arrow-right"></i>
+                Ver zona
+              </button>
+            </div>
+            <div class="zona-tag">
+              <i class="fa-solid fa-tree"></i> Exterior
+            </div>
+          </div>
+          <div class="zona-info">
+            <h3 class="zona-name">Zonas Verdes</h3>
+            <p class="zona-short">Espacios naturales donde los estudiantes se reúnen, estudian al aire libre y disfrutan del entorno del campus.</p>
+            <div class="zona-meta">
+              <span><i class="fa-solid fa-images"></i> 3 Fotos</span>
+              <span><i class="fa-solid fa-volume-high"></i> Audio ambiente</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Zona 2 -->
+        <article class="zona-card" data-category="academica" data-zona="cafeteria">
+          <div class="zona-img-wrap">
+            <div class="zona-img-placeholder">
+              <img src="media/images/biblioteca/foto1.png" alt="Biblioteca">
+            </div>
+            <div class="zona-overlay">
+              <button class="btn-explore" onclick="openZona('cafeteria')">
+                <i class="fa-solid fa-arrow-right"></i>
+                Ver zona
+              </button>
+            </div>
+            <div class="zona-tag academica">
+              <i class="fa-solid fa-graduation-cap"></i> Académica
+            </div>
+          </div>
+          <div class="zona-info">
+            <h3 class="zona-name">CRAI</h3>
+            <p class="zona-short">Centro de recursos académicos, con salas de estudio individuales y colectivas disponibles para toda la comunidad universitaria.</p>
+            <div class="zona-meta">
+              <span><i class="fa-solid fa-images"></i> 2 Fotos</span>
+              <span><i class="fa-solid fa-volume-high"></i> Audio ambiente</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Zona 3 -->
+        <article class="zona-card" data-category="social" data-zona="cafeteria2">
+          <div class="zona-img-wrap">
+            <div class="zona-img-placeholder">
+              <img src="media/images/cafeteria/foto1.jpeg" alt="Biblioteca">
+            </div>
+            <div class="zona-overlay">
+              <button class="btn-explore" onclick="openZona('cafeteria2')">
+                <i class="fa-solid fa-arrow-right"></i>
+                Ver zona
+              </button>
+            </div>
+            <div class="zona-tag social">
+              <i class="fa-solid fa-users"></i> Social
+            </div>
+          </div>
+          <div class="zona-info">
+            <h3 class="zona-name">Cafetería Central</h3>
+            <p class="zona-short">Espacio de encuentro y descanso estudiantil, centro de la vida social del campus con ambiente dinámico.</p>
+            <div class="zona-meta">
+              <span><i class="fa-solid fa-images"></i> 2 Fotos</span>
+              <span><i class="fa-solid fa-volume-high"></i> Audio ambiente</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Zona 4 placeholder -->
+        <article class="zona-card zona-placeholder-card" data-category="exterior">
+          <div class="zona-img-wrap">
+            <div class="zona-img-placeholder dashed">
+              <i class="fa-solid fa-plus"></i>
+              <span>Agregar zona adicional</span>
+            </div>
+          </div>
+          <div class="zona-info">
+            <h3 class="zona-name" style="opacity:0.4">Zona por documentar</h3>
+            <p class="zona-short" style="opacity:0.4">Esta tarjeta puede ser completada con el contenido multimedia de una nueva zona del campus.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL ZONA -->
+  <div class="modal-overlay" id="zonaModal">
+    <div class="modal-container">
+      <button class="modal-close" id="modalClose">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-layout">
+        <!-- Galería -->
+        <div class="modal-gallery">
+          <div class="gallery-main">
+            <div class="gallery-main-img" id="galleryMain">
+              <div class="media-placeholder large">
+                <i class="fa-solid fa-image"></i>
+                <span>Imagen principal zona (1200×800px)</span>
+              </div>
+            </div>
+            <div class="gallery-thumbs" id="galleryThumbs">
+              <div class="thumb active">
+                <div class="media-placeholder thumb-ph"><i class="fa-solid fa-image"></i></div>
+              </div>
+              <div class="thumb">
+                <div class="media-placeholder thumb-ph"><i class="fa-solid fa-image"></i></div>
+              </div>
+              <div class="thumb">
+                <div class="media-placeholder thumb-ph"><i class="fa-solid fa-image"></i></div>
+              </div>
+              <div class="thumb add-thumb">
+                <i class="fa-solid fa-plus"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Info -->
+        <div class="modal-info">
+          <div class="modal-tag" id="modalTag">
+            <i class="fa-solid fa-location-dot"></i> Zona
+          </div>
+          <h2 class="modal-title" id="modalTitle">Nombre de la Zona</h2>
+          <p class="modal-desc" id="modalDesc">Descripción detallada del espacio seleccionado. Aquí se presentará la información recolectada por el equipo sobre las características del lugar, su uso por parte de la comunidad estudiantil y su importancia dentro del campus.</p>
+
+          <!-- Audio Player -->
+          <div class="audio-section">
+            <div class="audio-header">
+              <i class="fa-solid fa-waveform-lines"></i>
+              <span>Audio Ambiente</span>
+            </div>
+            <div class="audio-player" id="audioPlayer">
+              <div class="audio-placeholder">
+                <i class="fa-solid fa-microphone"></i>
+                <div class="audio-info">
+                  <span class="audio-name">ambiente_zona.mp3</span>
+                  <!-- <span class="audio-hint">Sube el archivo de audio al directorio /media/audio/</span> -->
+                </div>
+              </div>
+              <div class="audio-controls">
+                <button class="audio-btn play-btn" id="playBtn">
+                  <i class="fa-solid fa-play"></i>
+                </button>
+                <div class="audio-bar">
+                  <div class="audio-progress" id="audioProgress"></div>
+                </div>
+                <span class="audio-time">0:00</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Datos -->
+          <div class="modal-data-grid">
+            <div class="data-item">
+              <i class="fa-solid fa-images"></i>
+              <div>
+                <strong>Fotografías</strong>
+                <span id="modalFotos">6 imágenes</span>
+              </div>
+            </div>
+            <div class="data-item">
+              <i class="fa-solid fa-tag"></i>
+              <div>
+                <strong>Categoría</strong>
+                <span id="modalCategoria">Exterior</span>
+              </div>
+            </div>
+            <div class="data-item">
+              <i class="fa-solid fa-clock"></i>
+              <div>
+                <strong>Horario</strong>
+                <span>6:00 AM — 10:00 PM</span>
+              </div>
+            </div>
+            <div class="data-item">
+              <i class="fa-solid fa-users"></i>
+              <div>
+                <strong>Aforo</strong>
+                <span>Abierto al campus</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GALERÍA GENERAL -->
+  <section class="galeria-section" id="galeria">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">
+          <i class="fa-solid fa-images"></i>
+          Galería
+        </div>
+        <h2 class="section-title">Registro Fotográfico</h2>
+        <p class="section-desc">Colección de imágenes documentadas durante la fase de recolección multimedia del proyecto.</p>
+      </div>
+      <div class="galeria-mosaic" id="galeriaMosaic">
+        <!-- Placeholders del mosaico -->
+        <div class="mosaic-item large">
+          <div class="media-placeholder"><i class="fa-solid fa-image"></i><span>Foto destacada (1200×800px)</span></div>
+        </div>
+        <div class="mosaic-item">
+          <div class="media-placeholder"><i class="fa-solid fa-image"></i><span>Foto (600×400px)</span></div>
+        </div>
+        <div class="mosaic-item">
+          <div class="media-placeholder"><i class="fa-solid fa-image"></i><span>Foto (600×400px)</span></div>
+        </div>
+        <div class="mosaic-item">
+          <div class="media-placeholder"><i class="fa-solid fa-image"></i><span>Foto (600×400px)</span></div>
+        </div>
+        <div class="mosaic-item">
+          <div class="media-placeholder"><i class="fa-solid fa-image"></i><span>Foto (600×400px)</span></div>
+        </div>
+        <div class="mosaic-item tall">
+          <div class="media-placeholder"><i class="fa-solid fa-image"></i><span>Foto vertical (600×800px)</span></div>
+        </div>
+      </div>
+      <div class="galeria-cta">
+        <!-- <p class="upload-hint">
+          <i class="fa-solid fa-circle-info"></i>
+          Para agregar imágenes, coloca los archivos en la carpeta <code>/media/images/</code> y actualiza el array en <code>js/data.js</code>
+        </p> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ACERCA DEL PROYECTO -->
+  <section class="acerca-section" id="acerca">
+    <div class="container">
+      <div class="acerca-grid">
+        <div class="acerca-visual">
+          <div class="acerca-img-main">
+            <img src="media/images/general/hero.jpg" alt="Equipo UAO" style="width:100%;height:100%;object-fit:cover;" />
+          </div>
+          <div class="acerca-img-float">
+            <img src="media/logo/logo-uao2.png" alt="Equipo UAO" style="width:100%;height:100%;object-fit:cover;" />
+          </div>
+          <div class="acerca-badge-stat">
+            <div class="badge-stat-num">2026</div>
+            <div class="badge-stat-label">Año del Proyecto</div>
+          </div>
+        </div>
+        <div class="acerca-content">
+          <div class="section-tag">
+            <i class="fa-solid fa-circle-info"></i>
+            Acerca de
+          </div>
+          <h2 class="section-title">Escuchando al Campus UAO</h2>
+          <!-- <p class="acerca-text">Este proyecto es un prototipo de aplicación web multimedia adaptativa desarrollado en la asignatura <strong>Arquitectura de Sistemas Multimedia</strong> de la Universidad Autónoma de Occidente.</p> -->
+          <p class="acerca-text">El objetivo de esta iniciativa es documentar zonas representativas del campus mediante fotografías, audio ambiente y descripciones, permitiendo una exploración interactiva de los espacios universitarios.</p>
+
+          <div class="objetivo-list">
+            <div class="objetivo-item">
+              <div class="objetivo-icon"><i class="fa-solid fa-camera"></i></div>
+              <div>
+                <strong>Recolección Multimedia</strong>
+                <p>Fotografías y grabaciones de audio ambiente de las zonas del campus.</p>
+              </div>
+            </div>
+            <div class="objetivo-item">
+              <div class="objetivo-icon"><i class="fa-solid fa-desktop"></i></div>
+              <div>
+                <strong>Interfaz Navegable</strong>
+                <p>Diseño web interactivo con exploración visual de los espacios.</p>
+              </div>
+            </div>
+            <div class="objetivo-item">
+              <div class="objetivo-icon"><i class="fa-solid fa-check-circle"></i></div>
+              <div>
+                <strong>Usabilidad y Accesibilidad</strong>
+                <p>Evaluación continua para garantizar una experiencia de usuario óptima.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="equipo-section">
+            <h4 class="equipo-title"><i class="fa-solid fa-users"></i> Equipo de desarrollo</h4>
+            <div class="equipo-grid">
+              <div class="equipo-member">
+                <div class="member-avatar"><i class="fa-solid fa-user"></i></div>
+                <span>Sebastian Reyes</span>
+              </div>
+              <div class="equipo-member">
+                <div class="member-avatar"><i class="fa-solid fa-user"></i></div>
+                <span>Alejandro Pantoja</span>
+              </div>
+              <div class="equipo-member">
+                <div class="member-avatar"><i class="fa-solid fa-user"></i></div>
+                <span>Juan Pablo Campo</span>
+              </div>
+              <div class="equipo-member">
+                <div class="member-avatar"><i class="fa-solid fa-user"></i></div>
+                <span>Juan David Alvarez</span>
+              </div>
+            </div>
+            <p class="docente-note"><i class="fa-solid fa-chalkboard-teacher"></i> Docente: Juan Manuel Álvarez Quiñonez</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO / FOOTER -->
+  <footer class="footer" id="contacto">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-placeholder">
+            <img src="media/logo/logo-uao.png" alt="UAO" style="height:42px;" />
+          </div>
+          <p class="footer-desc">Aplicación web multimedia para la exploración del Campus de la Universidad Autónoma de Occidente, Cali.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Explorar</h5>
+          <ul>
+            <li><a href="#zonas"><i class="fa-solid fa-chevron-right"></i> Zonas del Campus</a></li>
+            <li><a href="#galeria"><i class="fa-solid fa-chevron-right"></i> Galería Fotográfica</a></li>
+            <li><a href="#acerca"><i class="fa-solid fa-chevron-right"></i> Sobre el Proyecto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Proyecto</h5>
+          <ul>
+            <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Arquitectura de Sistemas Multimedia</a></li>
+            <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Ingeniería Multimedia</a></li>
+            <li><a href="#"><i class="fa-solid fa-chevron-right"></i> UAO — 2026-1</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contacto</h5>
+          <ul class="footer-contact-list">
+            <li><i class="fa-solid fa-location-dot"></i> Cali, Valle del Cauca</li>
+            <li><i class="fa-solid fa-envelope"></i> multimedia@uao.edu.co</li>
+            <li><i class="fa-solid fa-globe"></i> www.uao.edu.co</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 Universidad Autónoma de Occidente — Proyecto ASM</span>
+        <span>Ingeniería Multimedia · 2026-1</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Volver arriba">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
